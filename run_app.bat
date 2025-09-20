@@ -1,0 +1,6 @@
+@echo off
+echo Activating Python 3.13.7 virtual environment...
+call excel_env_313\Scripts\activate.bat
+echo Starting Excel Merger Application...
+python excel_merger.py
+pause
